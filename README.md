@@ -114,9 +114,51 @@ Puedes ver un flujo completo en:
 
 ---
 
+## 🧠 Skills Demonstrated
+
+Este proyecto demuestra habilidades clave en análisis de datos y modelado de series de tiempo:
+
+- **Time Series Forecasting**  
+  Construcción de modelos predictivos para datos temporales utilizando Prophet.
+
+- **Data Cleaning & Transformation**  
+  Procesamiento y preparación de datos para modelado (feature selection, agregaciones, limpieza).
+
+- **Analytical Thinking**  
+  Diseño de enfoques de pronóstico estático y dinámico para distintos escenarios de negocio.
+
+- **Data Visualization**  
+  Creación de visualizaciones claras para interpretar tendencias, predicciones e intervalos de confianza.
+
+- **Modular Programming**  
+  Desarrollo de clases reutilizables (`Periods`, `ModelForecast`) para estructurar la lógica del modelo.
+
+- **Business Understanding**  
+  Aplicación del modelo a un caso real de telecomunicaciones (recargas OMV) enfocado en proyección de ingresos y comportamiento de usuarios.
+
+---
+
+## 🛠️ Tech Stack
+
+Las principales tecnologías utilizadas en este proyecto son:
+
+- **Python 3.11+**
+- **pandas** → Manipulación y transformación de datos
+- **matplotlib** → Visualización de datos
+- **prophet (Meta)** → Modelado de series de tiempo
+- **Jupyter Notebook** → Documentación interactiva y análisis exploratorio
+
+---
+
+
 ## 🔐 Nota sobre los datos
 
 Los datos utilizados en este proyecto han sido anonimizados o simulados para proteger información confidencial.
 
 La lógica del modelo se mantiene fiel a un entorno real de negocio.
 
+---
+
+## ✒️ Autor
+
+Carlos A. Palacio A.
